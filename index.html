@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+</style>
+    <title> Camilo Gamarra - Landing Page </title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <details class="accordion-nav">
+                <summary class="nav-link">Menú</summary>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#linktree" class="nav-link">Mis Redes</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </details>
+        </nav>
+    </header>
+
+    <section id="inicio" class="section profile-section">
+        <div class="profile-container">
+            <img src="./Mi Foto.jpeg" alt="Tu Foto de Perfil" class="profile-photo">
+            <h1 class="profile-name">Grado 11°1</h1>
+            <p class="profile-summary">
+                Estudiante de grado 11 con interés en tecnología y programación. Apasionado por aprender diseño web y crear proyectos creativos.
+            </p>
+            <div class="contact-info">
+                <p><strong>Correo:</strong><a href="mailto:kamilogamarra@gmail.com">kamilogamarra@gmail.com</a></p>
+                <p><strong>Teléfono:</strong><a href="https://wa.me/573189754646" target="_blank" rel="noopener noreferrer">+57 3189754646</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Estudios y Experiencia</h2>
+        <div class="section-content">
+            <h3>Estudios Realizados</h3>
+            <ul class="list">
+                <li>
+                    <h4>Proyectos Escolares | CASD </h4>
+                    <p>Desarrollo Web | Año de Finalización: 2025</p>
+                    <P>Descripción: Creación de páginas web como proyectos académicos usando HTML, CSS y JavaScript.</P>
+                </li>
+                <li>
+                    <h4>Ingeniería en Computación | Universidad Nacional</h4>
+                    <p>Ingeniero en Computación | Año de Finalización: 2030</p>
+                    <p>Descripción: Formación académica en desarrollo de software, sistemas operativos, bases de datos y redes de computadoras.</p>
+                </li>
+            </ul>
+
+            <h3>Experiencia Laboral</h3>
+            <ul class="list">
+                <li>
+                    <h4>Asistente de Cajero | Shopping Tex</h4>
+                    <p>Noviembre 2021 - Diciembre 2021 <br>Descripción: Trabaje como asistente de cajero en una tienda de ropa reconocida como Shopping Tex.</p>
+                </li>
+                <li>
+                    <h4>Proyecto de Hacking Ético | Auditoría de Seguridad en Redes</h4>
+                    <p>Julio 2026 - Presente <br>Descripción: Investigación y práctica de técnicas de ciberseguridad con fines educativos. Realización de pruebas de penetración en entornos controlados (CTF, laboratorios virtuales) para identificar vulnerabilidades y reforzar la seguridad de sistemas informáticos.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section skills-section">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>Habilidades Técnicas</h3>
+                <ul class="list-inline">
+                    <li>HTML5</li>
+                    <li>CSS3 (Flexbox, Grid)</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>Redes de computadoras</li>
+                    <li>Seguridad informática básica</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Habilidades Blandas</h3>
+                <ul class="list-inline">
+                    <li>Trabajo en Equipo</li>
+                    <li>Resolución de Problemas</li>
+                    <li>Pensamiento crítico</li>
+                    <li>Aprendizaje Rápido</li>
+                    <li>Atención al detalle</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="linktree" class="section linktree-section">
+        <h2 class="section-title">Mis Redes y Proyectos</h2>
+        <div class="linktree-container">
+            <img src="./Mi Foto2.jpeg" alt="Tu Foto de Perfil" class="profile-photo">
+            <a href="https://www.instagram.com/kamilonvm" target="_blank" class="linktree-link"><strong>Instagram</strong></a>
+            <a href="https://www.facebook.com/profile.php?id=100081155674934" target="_blank" class="linktree-link"><strong>Facebook</strong></a>
+            <a href="https://www.youtube.com/@kamiloGamarra" target="_blank" class="linktree-link"><strong>Youtube</strong></a>
+            </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+        <h2 class="section-title">Contáctame</h2>
+        <form action="https://formspree.io/f/tu-email-de-formspree" method="POST" class="contact-form">
+            <input type="text" name="nombre" placeholder="Tu Nombre" required>
+            <input type="email" name="_replyto" placeholder="Tu Correo Electrónico" required>
+            <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+            <button type="submit" class="submit-button">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Camilo Gamarra <br> Todos los derechos reservados.</p>
+        <p>Desde el ❤️ del CASD para todo el mundo</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
